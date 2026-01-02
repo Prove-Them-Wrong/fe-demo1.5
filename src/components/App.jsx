@@ -171,7 +171,7 @@ export default function App() {
   --------------------------------*/
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/fe-demo1.5/">
       <div className="app">
         <Navbar
           isLoggedIn={isLoggedIn}
