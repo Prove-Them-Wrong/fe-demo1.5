@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import "../styles/App.css";
 
 // Michael Iji actual product images
 const products = [

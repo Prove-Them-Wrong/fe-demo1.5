@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { v4 } from 'uuid'; // Add uuid via npm install uuid
+import "../styles/App.css";
 import CreateClient from './CreateClient';
 import MergeClients from './MergeClients';
 import ReferralTree from './ReferralTree';

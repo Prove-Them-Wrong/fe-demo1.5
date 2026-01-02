@@ -5,6 +5,7 @@ import {
   Routes,
   Navigate,
 } from "react-router-dom";
+import "../styles/App.css";
 
 import Home from "./Home";
 import Login from "./Login";
